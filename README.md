@@ -1,4 +1,4 @@
-# ml-musteri-ayrilma-tahmini
+"Bu çalışma bir Google Colab makine öğrenmesi defteri (musteri_ayrilma_tahmini.ipynb) olarak hazırlanmıştır; canlı web yayını yerine GitHub üzerindeki notebook çıktıları ve Colab bağlantısı üzerinden incelenebilir."
 # Müşteri Ayrılma (Churn) Tahmini — ML Sınıflandırma Projesi
 
 Bu proje, Google Colab üzerinde `pandas`, `numpy`, `scikit-learn` ve `matplotlib` kullanılarak hazırlanmış uçtan uca bir ikili sınıflandırma (churn tahmini) çalışmasıdır.
